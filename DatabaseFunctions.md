@@ -1,4 +1,3 @@
-# DatabaseFunctions
 This is a class in the project which will exposes the following functions:
 1. makeTables - Creates the initial tables needed for the App
 2. doGuestLogin - Makes DB changes for guest login
